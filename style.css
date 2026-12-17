@@ -9,6 +9,16 @@
     --bg-clr-2: #f6f3ef;
 }
 
+* {
+    -webkit-tap-highlight-color: transparent; 
+    outline: none; 
+}
+
+a, div {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
 body {
     font-family: Jost, sans-serif;
     color: var(--font-clr );
