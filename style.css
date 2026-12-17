@@ -489,6 +489,10 @@ header {
     display: none;
 }
 
+.see-all {
+    display: none;
+}
+
 @keyframes pulse {
     0% {transform: scale(1);}
     50% {transform: scale(1.1);}
@@ -611,16 +615,11 @@ header {
         height: 43px;
         font-size: 14px;
         line-height: 0.9;
-        text-align: end;
+        text-align: start;
     }
 
     .up-btn::before {
-       content: "✧";
-       font-size: 20px;
-       left: 20px;
-       position: absolute;
-       top: 10px;
-       left: 15px;
+        display: none;
     }
 
     .big-title {
@@ -734,14 +733,39 @@ header {
     }
 
     .price-cards {
-        margin-top: 30px;
-        margin-left: -220px;
-        gap: 25px;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        padding: 0 !important;
+    }
+
+    .sofa, .pot {
+        flex: 0 0 160px;
     }
 
     .flexbox-1 {
         margin: 0;
-        height: 270px;
+        height: 230px;
+        padding: 0;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .b-title {
+        display: none;
+    }
+
+    .see-all {
+        display: none;
+
+        white-space: nowrap;
+        height: 30px;
+        margin-top: 0;
+        position: relative;
+        top: -15px;
     }
 
     .price {
@@ -837,5 +861,9 @@ header {
 
     .small {
         display: none;
+    }
+
+    footer {
+        height: 130px;
     }
 }
