@@ -6,6 +6,7 @@
     --lit-clr: #686747;
     --eng-font: Outfit, sans-serif;
     --ru-font: Jost, sans-serif;
+    --bg-clr-2: #f6f3ef;
 }
 
 body {
@@ -21,6 +22,28 @@ header {
     padding: 0 40px;
     padding-top: 20px;
     min-height: 60px;
+}
+
+.alert {
+    position: fixed;
+    z-index: 9999;
+    background-color: var(--bg-clr-2);
+    border-radius: 20px;
+    height: 50px;
+    width: 94%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+}
+
+.alert.show {
+    opacity: 1;
+    visibility: visible;
 }
 
 .logo {
@@ -343,6 +366,20 @@ header {
     display: block;
     margin: 0 auto;
     padding: 0;
+
+    width: 100%;
+    max-width: 1600px;
+    height: 100%;
+    min-height: 300px;
+}
+
+.foot-img img {
+    border-radius: 20px;
+    object-fit: cover;
+    display: block;
+    overflow: hidden;
+
+    position: relative;
 }
 
 .foot-block-2 {
@@ -371,7 +408,7 @@ header {
 
 .foot-tit {
     position: relative;
-    right: 270px;
+    right: 230px;
     font-size: 50px;
     display: flex;
     line-height: 0.9;
@@ -380,7 +417,7 @@ header {
 
 .foot-tit-lil {
     position: relative;
-    right: 530px;
+    right: 490px;
     top: 30px;
 }
 
@@ -530,7 +567,7 @@ header {
         max-width: 100%;
     }
 
-    .formedia img {
+     .formedia img {
         width: 100%;
         height: auto;
         min-height: 320px;
