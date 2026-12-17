@@ -2,6 +2,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent; 
+    outline: none;
 }
 
 :root {
@@ -13,6 +15,11 @@
     --eng-font: Outfit, sans-serif;
     --ru-font: Jost, sans-serif;
     --bg-clr-2: #f6f3ef;
+}
+
+a, div {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
 }
 
 body {
@@ -233,4 +240,120 @@ a {
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+@media(max-width: 768px) {
+    *,*::before, *::after{
+        box-sizing: border-box;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        height: 50px;
+        padding: 0 20px;
+        margin: 0px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    :is(.search img, .fav img, .bask img) {
+        width: 40px;
+        height: auto;
+    }
+
+    .menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    .menu img {
+        width: 38px;
+        height: auto;
+    }
+
+    .icons {
+        gap: 5px;
+    }
+
+    .fav-tit {
+        font-size: 12px;
+        width: 38%;
+        height: 30px;
+    }
+
+    .fav-tit::before {
+        display: none;
+    }
+
+    .big-fav {
+        font-size: 40px;
+    }
+
+    .low-tit {
+        font-size: 14px;
+    }
+
+    .in-biggest-img {
+        position: absolute;
+        top: 150px;
+        left: 40px;
+    }
+
+    .fav-tit2, .count {
+        font-size: 14px;
+        margin: 0;
+    }
+
+    .fav-tit2 {
+        white-space: nowrap;
+    }
+
+    .before-grid {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .footer-tit, .small {
+        display: none;
+    }
+
+    footer {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .logo-2 {
+        font-size: 24px;
+    }
+
+    .inst img, .tg img, .pin img {
+        width: 40px;
+        height: auto;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .cart-item {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cart-item img {
+        width: 120px;
+    }
 }
