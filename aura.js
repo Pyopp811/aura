@@ -93,3 +93,17 @@ function cardRemover() {
 }
 
 cardRemover();
+
+const shareBtn = document.querySelectorAll('.bi-share');
+shareBtn.forEach(share => {
+    share.addEventListener('click', () => {
+        if (navigator.share) {
+            navigator.share({
+                title: 'Aura',
+                url: 'window.location.href'
+            }) .catch((err) => {
+                console.log('Перессылка отменена или не удалась');
+            });
+        }
+    })
+});
